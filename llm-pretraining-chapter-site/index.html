@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>安先生带您速通：大模型的预训练</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']]
+      },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">AZ</div>
+        <div class="brand-text">
+          <h1>安先生带您速通</h1>
+          <p>大模型面试经验及核心技术栈</p>
+        </div>
+      </div>
+
+      <div class="sidebar-block statement">
+        <div class="statement-title">说明</div>
+        <p>本网页为单章内容样例，聚焦“大模型的预训练”。布局尽量保持清晰、克制、易读，便于后续扩展为完整网站。</p>
+      </div>
+
+      <div class="sidebar-block nav-block">
+        <div class="nav-title">本章目录</div>
+        <nav id="sectionNav" class="section-nav"></nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <span class="footer-dot"></span>
+        <span>黑灰底 · 白字 · 双视图切换</span>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <div>
+          <div class="breadcrumb">第一章 / 大模型的预训练</div>
+          <h2 id="pageTitle">Transformer 预训练架构</h2>
+        </div>
+        <div class="mode-switch" role="tablist" aria-label="内容视图切换">
+          <button id="conceptBtn" class="mode-btn active" type="button">概念速通</button>
+          <button id="interviewBtn" class="mode-btn" type="button">面经速通</button>
+        </div>
+      </header>
+
+      <section class="chapter-intro">
+        <p>这一章不追求把所有论文名字堆在一起，而是先把预训练的五个关键问题讲清楚：Transformer 作为底层骨架究竟解决了什么；编码器为什么偏理解；解码器为什么成为通用大模型主流；MoE 为什么能扩容但不白送算力；以及不同大模型的预训练架构到底该如何放在同一坐标系里比较。</p>
+      </section>
+
+      <article id="contentHost" class="content-host"></article>
+    </main>
+  </div>
+</body>
+</html>
